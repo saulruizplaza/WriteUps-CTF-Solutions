@@ -2,6 +2,13 @@
 <p align="center">
 
 <img src="img/banner.png" width="400">
+</p>
+
+## 📹 ¡Mira el procedimiento en mi canal de YouTube!
+
+| |
+|---|
+| [![Ver la resolución de Cap en YouTube](https://img.youtube.com/vi/ujGN-AXz6B4/maxresdefault.jpg)](https://www.youtube.com/watch?v=ujGN-AXz6B4) |
 
 
 ## ❓ ¿Qué es Cap?
