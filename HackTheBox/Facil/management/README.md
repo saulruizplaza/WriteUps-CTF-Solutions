@@ -1,6 +1,6 @@
 <center><h1>Management</h1></center>
 
-![Management](/img/banner.png)
+![Management](img/banner.png)
 
 ## ❓ ¿Qué es Management?
 
