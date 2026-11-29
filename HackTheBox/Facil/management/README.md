@@ -65,7 +65,7 @@ El siguiente objetivo es pasar de la ejecución de un comando aislado a una sesi
 
 Recibimos en Kali una conexión procedente de **10.129.221.130**, la IP de Management. Esta vez ejecutamos **id** desde la propia shell y volvemos a obtener **uid=996(openam)**. Así comprobamos que la sesión remota conserva la identidad de la cuenta de servicio.
 
-![Conexión recibida desde Management como openam](img/entrada.png)
+![Conexión recibida desde Management como openam](img/)
 
 Al abrirse la shell, aparece un aviso que indica que la sesión carece de terminal de control. Pasamos al tratamiento de la **TTY** y ajustamos las variables del entorno: asignamos **xterm** a **TERM** y **bash** a **SHELL**. Desde esta sesión continuamos con la enumeración local.
 
@@ -98,6 +98,8 @@ Antes de ejecutar la reverse shell, es necesario ponernos a escuchar al puerto 4
 
 Pegamos este comando reemplazando 'id' y ya hemos podido acceder al servidor
 
+![Intruccion](img/Reverse.png)
+
 
 ![Conexión recibida desde Management](img/entrada.png)
 
@@ -113,7 +115,7 @@ Una vez dentro del servidor como **openam**, revisamos el contenido de **/opt** 
 
 Desde la cuenta de servicio revisamos la configuración local de **OpenDS**. Encontramos la entrada LDAP de **Directory Manager**, cuyo atributo de contraseña utiliza el formato **SSHA512**. Se trata de un hash con sal asociado al administrador del directorio.
 
-![Entrada de Directory Manager en OpenDS](img/ssha512-detalle.png)
+![Entrada de Directory Manager en OpenDS](img/ssha512.png)
 
 No obstante, continuamos la enumeración en **GLPI**. La cuenta **openam** puede leer la configuración de conexión de esta aplicación. GLPI utiliza una base de datos local en **127.0.0.1** y se conecta con el usuario de base de datos **glpi**.
 
